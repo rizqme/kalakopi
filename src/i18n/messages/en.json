@@ -1,0 +1,96 @@
+{
+  "nav": {
+    "home": "Home",
+    "shop": "Products",
+    "roasted": "Roasted Coffee",
+    "green": "Green Beans",
+    "origins": "Origins",
+    "journal": "Journal",
+    "about": "About",
+    "cart": "Cart"
+  },
+  "home": {
+    "hero": {
+      "title": "Direct from Indonesian Farmers",
+      "subtitle": "Exceptional coffee sourced sustainably",
+      "cta": "View Catalogues"
+    },
+    "categories": {
+      "roasted": {
+        "title": "Roasted Coffee",
+        "description": "Artisanally roasted beans ready to brew"
+      },
+      "green": {
+        "title": "Green Beans",
+        "description": "For roasters seeking exceptional origins"
+      },
+      "origins": {
+        "title": "Origin Stories",
+        "description": "Meet the farmers and their land"
+      }
+    },
+    "featured": {
+      "title": "Featured Origins",
+      "viewAll": "View All Origins"
+    },
+    "farmers": {
+      "title": "Farmer Spotlight",
+      "readMore": "Read Their Story"
+    },
+    "bestsellers": {
+      "title": "Recommended Products",
+      "viewAll": "View All Products",
+      "addToCart": "Add to Cart"
+    },
+    "values": {
+      "title": "Why Kalakopi",
+      "directTrade": {
+        "title": "Direct Trade",
+        "description": "Fair prices straight to farmers"
+      },
+      "sustainable": {
+        "title": "Sustainable",
+        "description": "Environmentally conscious farming"
+      },
+      "traceable": {
+        "title": "Traceable",
+        "description": "Know your coffee's journey"
+      },
+      "quality": {
+        "title": "Quality",
+        "description": "Specialty grade beans only"
+      }
+    },
+    "journal": {
+      "title": "From the Journal",
+      "viewAll": "Read More Stories"
+    },
+    "newsletter": {
+      "title": "Stay Connected",
+      "subtitle": "Get updates on new harvests and exclusive offers",
+      "placeholder": "Your email",
+      "button": "Subscribe"
+    }
+  },
+  "footer": {
+    "company": {
+      "title": "Company",
+      "about": "About Us",
+      "contact": "Contact",
+      "shipping": "Shipping",
+      "returns": "Returns"
+    },
+    "connect": {
+      "title": "Connect",
+      "newsletter": "Newsletter",
+      "instagram": "Instagram",
+      "wholesale": "Wholesale"
+    },
+    "legal": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "imprint": "Imprint"
+    },
+    "copyright": "© 2024 Kalakopi. All rights reserved."
+  }
+}

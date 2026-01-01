@@ -1,0 +1,96 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "shop": "Produkte",
+    "roasted": "Gerösteter Kaffee",
+    "green": "Rohkaffee",
+    "origins": "Herkunft",
+    "journal": "Journal",
+    "about": "Über uns",
+    "cart": "Warenkorb"
+  },
+  "home": {
+    "hero": {
+      "title": "Direkt von indonesischen Bauern",
+      "subtitle": "Außergewöhnlicher Kaffee nachhaltig bezogen",
+      "cta": "Kataloge ansehen"
+    },
+    "categories": {
+      "roasted": {
+        "title": "Gerösteter Kaffee",
+        "description": "Handwerklich geröstete Bohnen bereit zum Aufbrühen"
+      },
+      "green": {
+        "title": "Rohkaffee",
+        "description": "Für Röster auf der Suche nach außergewöhnlichen Herkünften"
+      },
+      "origins": {
+        "title": "Herkunftsgeschichten",
+        "description": "Lernen Sie die Bauern und ihr Land kennen"
+      }
+    },
+    "featured": {
+      "title": "Ausgewählte Herkünfte",
+      "viewAll": "Alle Herkünfte anzeigen"
+    },
+    "farmers": {
+      "title": "Bauern im Fokus",
+      "readMore": "Ihre Geschichte lesen"
+    },
+    "bestsellers": {
+      "title": "Empfohlene Produkte",
+      "viewAll": "Alle Produkte anzeigen",
+      "addToCart": "In den Warenkorb"
+    },
+    "values": {
+      "title": "Warum Kalakopi",
+      "directTrade": {
+        "title": "Direkthandel",
+        "description": "Faire Preise direkt an die Bauern"
+      },
+      "sustainable": {
+        "title": "Nachhaltig",
+        "description": "Umweltbewusste Landwirtschaft"
+      },
+      "traceable": {
+        "title": "Rückverfolgbar",
+        "description": "Kennen Sie die Reise Ihres Kaffees"
+      },
+      "quality": {
+        "title": "Qualität",
+        "description": "Nur Spezialitätenkaffee"
+      }
+    },
+    "journal": {
+      "title": "Aus dem Journal",
+      "viewAll": "Mehr Geschichten lesen"
+    },
+    "newsletter": {
+      "title": "Bleiben Sie verbunden",
+      "subtitle": "Erhalten Sie Updates zu neuen Ernten und exklusive Angebote",
+      "placeholder": "Ihre E-Mail",
+      "button": "Abonnieren"
+    }
+  },
+  "footer": {
+    "company": {
+      "title": "Unternehmen",
+      "about": "Über uns",
+      "contact": "Kontakt",
+      "shipping": "Versand",
+      "returns": "Rückgabe"
+    },
+    "connect": {
+      "title": "Verbinden",
+      "newsletter": "Newsletter",
+      "instagram": "Instagram",
+      "wholesale": "Großhandel"
+    },
+    "legal": {
+      "privacy": "Datenschutz",
+      "terms": "AGB",
+      "imprint": "Impressum"
+    },
+    "copyright": "© 2024 Kalakopi. Alle Rechte vorbehalten."
+  }
+}

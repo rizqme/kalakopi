@@ -1,0 +1,142 @@
+{
+  "products": [
+    {
+      "id": "sumatra-gayo-roasted",
+      "name": {
+        "en": "Sumatra Gayo",
+        "de": "Sumatra Gayo"
+      },
+      "description": {
+        "en": "Highland arabica with earthy notes",
+        "de": "Hochland-Arabica mit erdigen Noten"
+      },
+      "roastLevel": {
+        "en": "Medium Roast",
+        "de": "Mittlere Röstung"
+      },
+      "price": 18.00,
+      "currency": "EUR",
+      "image": "/images/roasted_coffee.png",
+      "category": "roasted",
+      "origin": "Sumatra",
+      "elevation": 1500,
+      "isBestSeller": true,
+      "inStock": true
+    },
+    {
+      "id": "java-ijen-roasted",
+      "name": {
+        "en": "Java Ijen",
+        "de": "Java Ijen"
+      },
+      "description": {
+        "en": "Volcanic soil, complex flavor profile",
+        "de": "Vulkanboden, komplexes Geschmacksprofil"
+      },
+      "roastLevel": {
+        "en": "Medium Roast",
+        "de": "Mittlere Röstung"
+      },
+      "price": 19.00,
+      "currency": "EUR",
+      "image": "/images/roasted_coffee.png",
+      "category": "roasted",
+      "origin": "Java",
+      "elevation": 1400,
+      "isBestSeller": true,
+      "inStock": true
+    },
+    {
+      "id": "flores-bajawa-roasted",
+      "name": {
+        "en": "Flores Bajawa",
+        "de": "Flores Bajawa"
+      },
+      "description": {
+        "en": "Floral notes with chocolate finish",
+        "de": "Blumige Noten mit Schokoladenabgang"
+      },
+      "roastLevel": {
+        "en": "Light Roast",
+        "de": "Helle Röstung"
+      },
+      "price": 20.00,
+      "currency": "EUR",
+      "image": "/images/roasted_coffee.png",
+      "category": "roasted",
+      "origin": "Flores",
+      "elevation": 1600,
+      "isBestSeller": true,
+      "inStock": true
+    },
+    {
+      "id": "bali-kintamani-roasted",
+      "name": {
+        "en": "Bali Kintamani",
+        "de": "Bali Kintamani"
+      },
+      "description": {
+        "en": "Citrus notes with bright acidity",
+        "de": "Zitrusnoten mit heller Säure"
+      },
+      "roastLevel": {
+        "en": "Medium Roast",
+        "de": "Mittlere Röstung"
+      },
+      "price": 18.00,
+      "currency": "EUR",
+      "image": "/images/roasted_coffee.png",
+      "category": "roasted",
+      "origin": "Bali",
+      "elevation": 1200,
+      "isBestSeller": true,
+      "inStock": true
+    },
+    {
+      "id": "sumatra-gayo-green",
+      "name": {
+        "en": "Sumatra Gayo Green",
+        "de": "Sumatra Gayo Grün"
+      },
+      "description": {
+        "en": "Unroasted highland arabica beans",
+        "de": "Ungeröstete Hochland-Arabica-Bohnen"
+      },
+      "roastLevel": {
+        "en": "Green Beans",
+        "de": "Grüne Bohnen"
+      },
+      "price": 14.00,
+      "currency": "EUR",
+      "image": "/images/raw_coffee.png",
+      "category": "green",
+      "origin": "Sumatra",
+      "elevation": 1500,
+      "isBestSeller": false,
+      "inStock": true
+    },
+    {
+      "id": "java-ijen-green",
+      "name": {
+        "en": "Java Ijen Green",
+        "de": "Java Ijen Grün"
+      },
+      "description": {
+        "en": "Unroasted beans from volcanic soil",
+        "de": "Ungeröstete Bohnen vom Vulkanboden"
+      },
+      "roastLevel": {
+        "en": "Green Beans",
+        "de": "Grüne Bohnen"
+      },
+      "price": 15.00,
+      "currency": "EUR",
+      "image": "/images/raw_coffee.png",
+      "category": "green",
+      "origin": "Java",
+      "elevation": 1400,
+      "isBestSeller": false,
+      "inStock": true
+    }
+  ]
+}
